@@ -1,0 +1,201 @@
+{
+  "info": {
+    "_postman_id": "db1be1a8-c6e7-4c4c-bc14-f5e78e581e5c",
+    "name": "API_Canchas_Los_Sauces",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58722850",
+    "_collection_link": "https://go.postman.co/collection/58722850-db1be1a8-c6e7-4c4c-bc14-f5e78e581e5c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar todas las canchas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/canchas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "canchas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar canchas por deporte",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/canchas?deporte=futbol",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "canchas"
+          ],
+          "query": [
+            {
+              "key": "deporte",
+              "value": "futbol"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar cancha por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/canchas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "canchas",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar reservas por fecha",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/canchas/1/reservas?fecha=2026-11-28",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "canchas",
+            "1",
+            "reservas"
+          ],
+          "query": [
+            {
+              "key": "fecha",
+              "value": "2026-11-28"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear reserva",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cliente\": \"Juan Pérez\",\r\n  \"fecha\": \"2026-11-28\",\r\n  \"horaInicio\": 20,\r\n  \"duracion\": 1\r\n}\r\n\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/canchas/1/reservas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "canchas",
+            "1",
+            "reservas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar reserva por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/reservas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "reservas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cambiar hora de reserva",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"horaInicio\": 21\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/reservas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "reservas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cancelar reserva",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/reservas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "reservas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
